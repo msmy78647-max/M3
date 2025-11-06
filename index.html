@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاكيت نايك "دوبل فاس" الأصلي: ستايلان في جاكيت واحد!</title>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+            direction: rtl;
+            text-align: right;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header/Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #000 0%, #1a1a1a 50%, #ff6b35 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            font-weight: 900;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero-subtitle {
+            font-size: 24px;
+            margin-bottom: 30px;
+            color: #fff;
+            font-weight: 300;
+        }
+
+        .hero-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-images img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .offer-box {
+            background: #ff6b35;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+        }
+
+        .offer-box h2 {
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        .offer-box p {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 60px 0;
+            background: white;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #000;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-right: 5px solid #ff6b35;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: right;
+        }
+
+        .feature-card h3 {
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .feature-card p {
+            color: #666;
+        }
+
+        .feature-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        .feature-table th, .feature-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+        }
+
+        .feature-table th {
+            background-color: #ff6b35;
+            color: white;
+            font-size: 18px;
+        }
+
+        .feature-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Order Form Section */
+        .order-section {
+            background: linear-gradient(135deg, #ff6b35 0%, #ff5722 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .order-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .order-section h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .order-subtitle {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+            background: white;
+            color: #333;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .submit-button {
+            width: 100%;
+            background: #000;
+            color: white;
+            border: none;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .submit-button:hover {
+            background: #1a1a1a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .success-message {
+            display: none;
+            background: #4caf50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero-subtitle {
+                font-size: 20px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-images {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>جاكيت نايك "دوبل فاس" الأصلي: ستايلان في جاكيت واحد!</h1>
+            <p class="hero-subtitle">وداعاً للحيرة! جاكيت نايك "دوبل فاس" الثوري يمنحك مظهرين مختلفين في قطعة واحدة. الأناقة الدافئة التي تستحقها هذا الشتاء.</p>
+            
+            <div class="hero-images">
+                <img src="IMG-20251017-WA0025_20251103_012747_0003.jpg" alt="الوجه الأسود البافر">
+                <img src="IMG-20251017-WA0033_20251103_012751_0004.jpg" alt="الوجه الأبيض الصوف">
+            </div>
+
+            <div class="offer-box">
+                <h2>عرض خاص ومحدود: 249 درهم فقط!</h2>
+                <p>احصل على جاكيت "دوبل فاس" الآن + **توصيل مجاني**!</p>
+            </div>
+
+            <a href="#order-form" class="submit-button" style="text-decoration: none; display: inline-block; width: auto; padding: 18px 50px; margin-top: 0;">اطلب الآن واستفد من التوصيل المجاني!</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>لماذا تختار جاكيت "دوبل فاس"؟</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>تصميم ثنائي الوجه</h3>
+                    <p>اقلب الجاكيت في ثوانٍ! من ستايل البافر الأنيق إلى ستايل الصوف الدافئ. جاكيت واحد بمظهرين مختلفين.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>صوف البوا الفاخر</h3>
+                    <p>يوفر ملمساً ناعماً وراحة فائقة، ويحتفظ بحرارة الجسم بفعالية لدفء مضاعف.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>جودة نايك الأصلية</h3>
+                    <p>تصميم أصلي ومواد متينة تدوم طويلاً، مما يضمن لك منتجاً عالي الجودة.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>مقاومة الرياح</h3>
+                    <p>الوجه الخارجي مصمم لحمايتك من الرياح والأمطار الخفيفة، مما يجعله مثالياً لمختلف الأجواء.</p>
+                </div>
+            </div>
+
+            <h2>المواصفات الرئيسية</h2>
+            <table class="feature-table">
+                <thead>
+                    <tr>
+                        <th>الميزة</th>
+                        <th>الوصف</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>**الدفء**</td>
+                        <td>حشوة عالية الجودة وصوف ناعم يضمنان الدفء في أشد الأجواء برودة.</td>
+                    </tr>
+                    <tr>
+                        <td>**التصميم**</td>
+                        <td>قابل للقلب (Reversible) - بافر عصري وصوف بوا دافئ.</td>
+                    </tr>
+                    <tr>
+                        <td>**الألوان المتاحة**</td>
+                        <td>أسود/أبيض، أبيض/أسود.</td>
+                    </tr>
+                    <tr>
+                        <td>**المقاسات**</td>
+                        <td>M, L, XL, XXL.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-section" id="order-form">
+        <div class="order-content">
+            <h2>اطلب الآن واستفد من التوصيل المجاني!</h2>
+            <p class="order-subtitle">املأ البيانات أدناه لتأكيد طلبك وسنتواصل معك خلال 24 ساعة.</p>
+            
+            <div class="success-message" id="successMessage">
+                ✓ تم استقبال طلبك بنجاح! سنتواصل معك قريباً لتأكيد التفاصيل.
+            </div>
+            
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل *</label>
+                    <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="مثال: 05xxxxxxxx">
+                    </div>
+                    <div class="form-group">
+                        <label for="city">المدينة *</label>
+                        <input type="text" id="city" name="city" required placeholder="أدخل مدينتك">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">العنوان التفصيلي *</label>
+                    <input type="text" id="address" name="address" required placeholder="شارع، رقم المنزل، الحي">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="size">القياس *</label>
+                        <select id="size" name="size" required>
+                            <option value="">اختر القياس</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="color">اللون *</label>
+                        <select id="color" name="color" required>
+                            <option value="">اختر اللون</option>
+                            <option value="أسود/أبيض">أسود (بافر) / أبيض (صوف)</option>
+                            <option value="أبيض/أسود">أبيض (بافر) / أسود (صوف)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-button">أكمل الطلب الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 جاكيت نايك دوبل فاس. جميع الحقوق محفوظة.</p>
+            <p>ضمان استبدال واسترجاع خلال 7 أيام.</p>
+        </div>
+    </footer>
+
+    <script>
+        const TELEGRAM_BOT_TOKEN = '8387473741:AAGHOI-oS7HXYFPSKfBmzotZ2PGCGNxhJiU';
+        const TELEGRAM_CHAT_ID = '6781508116';
+
+        document.getElementById('orderForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const city = document.getElementById('city').value;
+            const address = document.getElementById('address').value;
+            const size = document.getElementById('size').value;
+            const color = document.getElementById('color').value;
+
+            const message = `
+🛍️ *طلب جديد - جاكيت نايك دوبل فاس*
+
+👤 *الاسم:* ${name}
+📞 *الهاتف:* ${phone}
+🏙️ *المدينة:* ${city}
+📍 *العنوان:* ${address}
+📏 *القياس:* ${size}
+🎨 *اللون:* ${color}
+
+⏰ *التاريخ:* ${new Date().toLocaleString('ar-EG')}
+            `;
+
+            const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
+            
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        chat_id: TELEGRAM_CHAT_ID,
+                        text: message,
+                        parse_mode: 'Markdown' // استخدام Markdown لتنسيق الرسالة
+                    })
+                });
+
+                if (response.ok) {
+                    document.getElementById('successMessage').style.display = 'block';
+                    document.getElementById('orderForm').reset();
+                    
+                    // إخفاء رسالة النجاح بعد 5 ثوانٍ
+                    setTimeout(() => {
+                        document.getElementById('successMessage').style.display = 'none';
+                    }, 5000);
+                } else {
+                    alert('حدث خطأ في إرسال الطلب. يرجى المحاولة مرة أخرى.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('حدث خطأ في الاتصال. يرجى التحقق من الاتصال بالإنترنت.');
+            }
+        });
+    </script>
+</body>
+</html>
